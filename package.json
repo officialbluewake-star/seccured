@@ -4,13 +4,13 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build --no-lint --turbopack",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.57.4",
-    "next": "15.5.3",
+    "next": "^16.3.5",
     "nodemailer": "^7.0.9",
     "react": "19.1.0",
     "react-dom": "19.1.0"
